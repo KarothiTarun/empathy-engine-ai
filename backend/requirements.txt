@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+gtts
+vaderSentiment
+python-multipart
+imageio-ffmpeg
